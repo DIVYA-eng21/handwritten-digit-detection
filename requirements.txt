@@ -1,0 +1,11 @@
+tensorflow
+tensorflow-datasets==4.9.9
+tensorflow-metadata==1.17.2
+numpy==1.26.4
+pandas==2.2.3
+protobuf==5.29.5
+googleapis-common-protos==1.70.0
+matplotlib
+Pillow
+importlib-resources
+jupyter
